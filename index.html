@@ -1,44 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LuxeNest</title>
-    <link rel="icon" type="image/png" href="luxenestlogo.png">
-    <link rel="stylesheet" href="style.css">
-
-</head>
-<body>
-<header>
-    <nav>
-        <div class="logo">
-            <img src="luxenesttextlogo.png" alt="LuxeNest Logo" id="l1">
-            <img src=" login.png" alt="login icon" href="login.html" id="l2">
-            <img src="kart.png" alt="cart icon"href="cart.html" id="l3">
-
-            <!-- Added: the search field stays hidden until the custom icon is clicked -->
-            <div class="nav-search" id="searchBox">
-                <label class="search-trigger" for="searchInput" id="searchTrigger">
-                    <img src="search.png" alt="Search" class="search-logo" id="searchIcon">
-                </label>
-                <input type="search" placeholder="Search products..." class="search-input" id="searchInput">
-            </div>
+    <link rel="icon" type="image/png" href="luxenestlogo.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <img class="brand-logo" src="luxenesttextlogo.png" alt="LuxeNest" />
+          <span class="brand-tag">PERSONALIZED. PREMIUM. YOURS.</span>
         </div>
-    </nav>
-</header>
-<div class="page-logo-wrap">
-    <div class="menu-radial-group">
-        <img src="finalmenu.jpeg" alt="menu" id="menu" class="rotate-image menu-center-image">
-        <img src="phone-removebg-preview.png" alt="Product 1" class="radial-product radial-product-1">
-        <img src="keychain.png" alt="Product 2" class="radial-product radial-product-2">
-        <img src="bracelet2.png" alt="Product 3" class="radial-product radial-product-3">
-        <img src="mousepad.png" alt="Product 4" class="radial-product radial-product-4">
-        <img src="cups.png" alt="Product 5" class="radial-product radial-product-5">
-        <img src="photoframes.png" alt="Product 6" class="radial-product radial-product-6">
-        <img src="tshirt.png" alt="Product 7" class="radial-product radial-product-7">
-        <img src="andmore.png" alt="Product 8" class="radial-product radial-product-8">
+
+        <nav class="nav-menu" aria-label="Primary navigation">
+          <a class="active" href="#">HOME</a>
+          <a href="#">SHOP</a>
+          <a href="#">CUSTOMIZE</a>
+          <a href="#">COLLECTIONS</a>
+          <a href="#">ABOUT US</a>
+          <a href="#">CONTACT</a>
+        </nav>
+
+        <div class="nav-icons">
+          <button class="icon-btn" aria-label="Search">
+            <img src="search.png" alt="Search" />
+          </button>
+          <button class="icon-btn" aria-label="Account">
+            <img src="login.png" alt="Account" />
+          </button>
+          <button class="icon-btn cart-btn" aria-label="Cart">
+            <img src="kart.png" alt="Cart" />
+            <span class="badge">2</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="hero">
+        <section class="hero-copy">
+          <p class="mini-heading">WELCOME TO LUXENEST</p>
+          <h1>
+            <span class="accent">Crafted</span>
+            <span class="light">for You.</span>
+            <span class="light">Designed to</span>
+            <span class="accent">Impress.</span>
+          </h1>
+          <p class="hero-subtitle">Luxury Personalized Gifts for Every Occasion.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#">SHOP NOW</a>
+            <a class="btn btn-secondary" href="#">CUSTOMIZE YOUR GIFT</a>
+          </div>
+
+          <div class="reviews">
+            <div class="avatar-group" aria-label="Customer reviews">
+              <span class="avatar">A</span>
+              <span class="avatar">M</span>
+              <span class="avatar">J</span>
+              <span class="avatar">R</span>
+            </div>
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>4.9 (2,300+ Reviews)</p>
+          </div>
+        </section>
+
+        <section class="hero-visual" aria-label="Luxury product orbit">
+          <div class="orbit-shell" id="orbitShell">
+            <div class="orbit-line"></div>
+            <div class="logo-core" id="logoCore" tabindex="0" role="button" aria-label="Reveal LuxeNest products">
+              <img src="finalmenu.jpeg" alt="LuxeNest logo" />
+            </div>
+
+            <div class="orbit-item item-gift">
+              <img src="andmore.png" alt="Gift Box" />
+              <span>Gift Box</span>
+            </div>
+            <div class="orbit-item item-photo">
+              <img src="photoframes.png" alt="Photo Frame" />
+              <span>Photo Frame</span>
+            </div>
+            <div class="orbit-item item-phone">
+              <img src="phone-removebg-preview.png" alt="Phone Case" />
+              <span>Phone Case</span>
+            </div>
+            <div class="orbit-item item-diary">
+              <img src="cups.png" alt="cups" />
+              <span>Cups</span>
+            </div>
+            <div class="orbit-item item-shirt">
+              <img src="tshirt.png" alt="T-Shirt" />
+              <span>T-Shirt</span>
+            </div>
+            <div class="orbit-item item-mug">
+              <img src="mousepad.png" alt="Mouse pads" />
+              <span>Mouse Pads</span>
+            </div>
+            <div class="orbit-item item-bracelet">
+              <img src="bracelet2.png" alt="Bracelet" />
+              <span>Bracelet</span>
+            </div>
+            <div class="orbit-item item-keychain">
+              <img src="keychain.png" alt="Keychain" />
+              <span>Keychain</span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <section class="features" aria-label="Features">
+        <article class="feature-card">
+          <h3>Premium Quality</h3>
+          <p>Finest materials</p>
+        </article>
+        <article class="feature-card">
+          <h3>Handmade</h3>
+          <p>Made with love</p>
+        </article>
+        <article class="feature-card">
+          <h3>Fast Delivery</h3>
+          <p>On time, every time</p>
+        </article>
+        <article class="feature-card">
+          <h3>100% Personalized</h3>
+          <p>Unique just for you</p>
+        </article>
+        <article class="feature-card">
+          <h3>Secure Payment</h3>
+          <p>Safe &amp; trusted</p>
+        </article>
+      </section>
+
+      <section class="stats" aria-label="Company statistics">
+        <article class="stat-card">
+          <h4>10,000+</h4>
+          <p>Happy Customers</p>
+        </article>
+        <article class="stat-card">
+          <h4>4.9/5</h4>
+          <p>Customer Rating</p>
+        </article>
+        <article class="stat-card">
+          <h4>150+</h4>
+          <p>Unique Designs</p>
+        </article>
+        <article class="stat-card">
+          <h4>24 Hours</h4>
+          <p>Dispatch Time</p>
+        </article>
+      </section>
+
+      <section class="story-section" aria-label="Story">
+        <h2>Every Gift Tells a Story.</h2>
+        <div class="ornament"></div>
+      </section>
     </div>
-</div>
-<script src="index.js" defer></script>
-</body>
+
+    <div class="particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
 </html>
