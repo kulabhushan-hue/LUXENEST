@@ -43,7 +43,7 @@ body::before {
 
 body::after {
   /* Premium animated gold shine that subtly highlights the metallic lines in the background image. */
-  background: linear-gradient(115deg, transparent 0%, rgba(255, 217, 2, 0.336) 20%, rgba(252, 204, 46, 0.22) 46%, rgba(223, 210, 37, 0.24) 70%, transparent 100%);
+  background: linear-gradient(115deg, transparent 0%, rgba(255, 217, 2, 0.24) 20%, rgba(252, 204, 46, 0.22) 46%, rgba(223, 210, 37, 0.24) 30%, transparent 100%);
   background-size: 220% 220%;
   background-position: -30% 0%;
   mix-blend-mode: screen;
@@ -234,7 +234,7 @@ body::after {
 }
 
 .hero-copy h1 .accent {
-  background: linear-gradient(135deg, #D6B06A 0%, #F5E3B2 100%);
+  background: linear-gradient(135deg, #D6B06A 0%, #ffbc02 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
