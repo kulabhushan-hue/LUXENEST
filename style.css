@@ -211,7 +211,7 @@ div {
 
 .radial-product:hover{
     transform:translate(-50%, -50%) scale(1.05);
-    box-shadow:0 10px 22px rgba(0,0,0,0.28);
+    box-shadow:0 10px 22px rgb(255, 239, 16);
 }
 
 #phonecase{
