@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap');
+
 :root {
   --bg: #090909;
   --text: #f5f5f5;
@@ -17,10 +19,12 @@ body {
   min-height: 100vh;
   font-family: "Segoe UI", Arial, sans-serif;
   color: var(--text);
-  background: radial-gradient(circle at 50% 40%, rgba(255,255,255,0.08), rgba(255,255,255,0.02) 18%, transparent 40%), linear-gradient(135deg, rgba(0,0,0,0.45), rgba(0,0,0,0.35)), url("backori.png") center/cover no-repeat;
+  background: radial-gradient(circle at 50% 40%, rgba(255,255,255,0.08), rgba(255,255,255,0.02) 18%, transparent 50%), linear-gradient(135deg, rgba(0,0,0,0.45), rgba(0,0,0,0.35)), url("backori.png") center/cover no-repeat;
   background-blend-mode: overlay, normal;
   overflow-x: hidden;
   position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
 }
 
 body::before,
@@ -38,8 +42,32 @@ body::before {
 }
 
 body::after {
-  background: linear-gradient(135deg, transparent 0%, rgba(212, 175, 55, 0.06) 45%, transparent 100%);
+  /* Premium animated gold shine that subtly highlights the metallic lines in the background image. */
+  background: linear-gradient(115deg, transparent 0%, rgba(255, 217, 2, 0.336) 20%, rgba(252, 204, 46, 0.22) 46%, rgba(223, 210, 37, 0.24) 70%, transparent 100%);
+  background-size: 220% 220%;
+  background-position: -30% 0%;
   mix-blend-mode: screen;
+  opacity: 0.75;
+  filter: saturate(1.1) contrast(1.03);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.9) 18%, rgba(0,0,0,1) 50%, rgba(0,0,0,0.9) 82%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.9) 18%, rgba(0,0,0,1) 50%, rgba(0,0,0,0.9) 82%, transparent 100%);
+  animation: goldShine 10s ease-in-out infinite;
+  transform: translateZ(0);
+}
+
+@keyframes goldShine {
+  0% {
+    background-position: -35% 0%;
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    background-position: 135% 0%;
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    background-position: 300% 0%;
+    transform: translate3d(0, 0, 0);
+  }
 }
 
 .page-shell {
@@ -184,38 +212,50 @@ body::after {
 .hero-copy {
   max-width: 620px;
   animation: fadeUp 0.8s ease both;
+  padding: 6px 0;
 }
 
 .mini-heading {
   margin: 0 0 14px;
-  color: var(--gold-soft);
-  font-size: 0.72rem;
-  letter-spacing: 0.38em;
+  font-family: "Cinzel", serif;
+  font-size: 14px;
   text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #D6B06A;
 }
 
-.hero h1 {
+.hero-copy h1 {
   margin: 0 0 18px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(2.2rem, 4.2vw, 3.8rem);
-  font-weight: 600;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  font-weight: 500;
   line-height: 1.08;
-  letter-spacing: 0.02em;
+  letter-spacing: -0.02em;
 }
 
-.hero h1 .accent {
-  color: var(--gold);
+.hero-copy h1 .accent {
+  background: linear-gradient(135deg, #D6B06A 0%, #F5E3B2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-weight: 600;
+  text-shadow: 0 0 18px rgba(214,176,106,.35);
 }
 
-.hero h1 .light {
-  color: var(--text);
+.hero-copy h1 .light {
+  color: #F8F5F0;
+  font-weight: 400;
 }
 
 .hero-subtitle {
   margin: 0 0 28px;
-  font-size: 1.05rem;
-  color: rgba(245,245,245,0.84);
-  letter-spacing: 0.04em;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: rgba(255,255,255,.82);
+  max-width: 520px;
+  text-shadow: 0 0 12px rgba(214,176,106,0.12);
 }
 
 .hero-actions {
@@ -244,15 +284,16 @@ body::after {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--gold), #f6df99);
+  background: linear-gradient(135deg, #d6b06a 0%, #f5e3b2 55%, #d6b06a 100%);
   color: #080808;
-  box-shadow: 0 12px 24px rgba(212, 175, 55, 0.18);
+  box-shadow: 0 12px 24px rgba(212, 175, 55, 0.22), inset 0 1px 0 rgba(255,255,255,0.35);
 }
 
 .btn-secondary {
   color: var(--text);
-  border: 1px solid rgba(212, 175, 55, 0.5);
-  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(214, 176, 106, 0.7);
+  background: rgba(255,255,255,0.03);
+  box-shadow: inset 0 0 0 1px rgba(214, 176, 106, 0.08);
 }
 
 .btn-secondary:hover {
