@@ -25,3 +25,6 @@ document.addEventListener("DOMContentLoaded", () => {
   logoCore.addEventListener("focus", showOrbit);
   logoCore.addEventListener("blur", hideOrbit);
 });
+function showDiv(){
+    document.getElementById("list").style.display = "block";
+}
