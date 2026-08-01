@@ -7,9 +7,14 @@
     <title>customize</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body><section class="personalize-section">
+<body>
+    <section class="personalize-section">
             <div class="personalize-content">
                 <span class="hero-label">PERSONALIZE YOUR CASE</span>
+                <h2 class="model-preview-title" id="modelPreviewTitle">Selected model: Choose a phone</h2>
+                <p class="model-preview-subtitle">We have a curated showcase ready for your chosen device.</p>
+
+                <div class="model-showcase" id="modelShowcase"></div>
 
                 <div class="customization-steps">
                     <div class="step-circle">
@@ -102,6 +107,37 @@
             </div>
         </section>
     </div>
-    
+
+    <script>
+        const showcaseImages = {
+            Apple: ['cc.jpg', 'hco.jpg', 'softcases.jpg'],
+            Samsung: ['designercase.webp', 'image.png', 'cc2.jpg'],
+            Oneplus: ['hardcase.webp', 'hc2.webp', 'siliconecases.webp'],
+            Xiaomi: ['cc2.jpg', 'designercase.webp', 'softcases.jpg'],
+            Realme: ['image.png', 'hco.jpg', 'hardcase.webp'],
+            Oppo: ['softcases.jpg', 'cc.jpg', 'designercase.webp'],
+            Nothing: ['cc2.jpg', 'image.png', 'hco.jpg'],
+            Asus: ['siliconecases.webp', 'hardcase.webp', 'cc.jpg'],
+            Iqoo: ['designercase.webp', 'softcases.jpg', 'image.png']
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const selectedModel = params.get('model') || 'Choose a phone';
+        const title = document.getElementById('modelPreviewTitle');
+        const showcase = document.getElementById('modelShowcase');
+
+        if (title) {
+            title.textContent = 'Selected model: ' + selectedModel;
+        }
+
+        if (showcase) {
+            const images = showcaseImages[selectedModel] || showcaseImages.Apple;
+            showcase.innerHTML = images.map((image, index) => `
+                <div class="showcase-card">
+                    <img src="${image}" alt="${selectedModel} case showcase ${index + 1}">
+                </div>
+            `).join('');
+        }
+    </script>
 </body>
 </html>
